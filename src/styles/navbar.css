@@ -1,0 +1,34 @@
+.navbar {
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border-color);
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 24px;
+  color: var(--primary);
+  margin: 0;
+}
+
+.search-container {
+  flex: 1;
+  max-width: 400px;
+  min-width: 200px;
+}
+
+.cart-indicator {
+  font-weight: bold;
+}
